@@ -1,0 +1,39 @@
+@import 'tailwindcss';
+
+:root {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    Roboto,
+    sans-serif;
+  font-size: 11px;
+  line-height: 1.4;
+  color: var(--figma-color-text);
+  background: var(--figma-color-bg);
+}
+
+/* Figma plugin CSS variables fallbacks for development */
+:root {
+  --figma-color-bg: #2c2c2c;
+  --figma-color-bg-secondary: #383838;
+  --figma-color-bg-tertiary: #444444;
+  --figma-color-text: #ffffff;
+  --figma-color-text-secondary: #b3b3b3;
+  --figma-color-text-tertiary: #808080;
+  --figma-color-border: #444444;
+  --figma-color-bg-brand: #0d99ff;
+  --figma-color-bg-brand-hover: #0c8ce9;
+  --figma-color-bg-brand-pressed: #0a7dd4;
+}
+
+body {
+  margin: 0;
+  padding: 8px;
+  min-height: 100vh;
+}
+
+* {
+  box-sizing: border-box;
+}

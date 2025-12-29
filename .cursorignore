@@ -1,0 +1,15 @@
+# Build configuration - AI should never touch these
+vite.config.ts
+eslint.config.js
+tsconfig.json
+tsconfig.app.json
+tsconfig.node.json
+tsconfig.plugin.json
+
+# Build scripts
+scripts/
+
+# Lock files
+pnpm-lock.yaml
+pnpm-workspace.yaml
+

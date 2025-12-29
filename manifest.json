@@ -1,0 +1,8 @@
+{
+  "name": "Figma Plugin Template",
+  "id": "figma-plugin-template",
+  "api": "1.0.0",
+  "main": "dist/plugin.js",
+  "ui": "dist/index.html",
+  "editorType": ["figma"]
+}

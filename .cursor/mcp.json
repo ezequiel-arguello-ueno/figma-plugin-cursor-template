@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "figma-typings": {
+      "command": "npx",
+      "args": ["figma-plugin-typings-mcp"]
+    }
+  }
+}

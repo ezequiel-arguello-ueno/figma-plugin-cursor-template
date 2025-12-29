@@ -1,0 +1,21 @@
+---
+alwaysApply: true
+---
+
+# Protected Files - Do Not Edit
+
+## Never Edit These Files
+
+These are entry points that bootstrap the app. They rarely need changes:
+
+- `index.html` - Vite entry point
+- `src/ui/main.tsx` - React bootstrap
+- `package.json` - Use `pnpm add <package>` instead of editing directly
+
+## If Build Breaks
+
+Do NOT try to fix config files. Instead:
+
+1. Check if recent code changes caused the error
+2. Suggest running `pnpm install` if dependencies are missing
+3. Ask the user to share the full error message
